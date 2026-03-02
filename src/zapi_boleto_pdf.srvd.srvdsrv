@@ -1,4 +1,4 @@
 @EndUserText.label: 'Service For Boleto'
 define service ZAPI_BOLETO_PDF {
-  expose ZC_PDF_BOLETO as BoletoPDF;
+  expose ZC_LRF_BOLETO_PDF_QUERY as BoletoPDF;
 }
